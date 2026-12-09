@@ -1,4 +1,3 @@
-
 import React from 'react';
 import {
   View,
@@ -7,7 +6,7 @@ import {
   StyleSheet,
 } from 'react-native';
 
-import ProfileCard from './ProfileCard';
+import ProfileCard from '../ProfileCard';
 
 const empleados = [
   {

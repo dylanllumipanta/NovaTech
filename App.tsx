@@ -11,8 +11,8 @@ import {
   SafeAreaView,
 } from 'react-native-safe-area-context';
 
-import CompanyHeader from './CompanyHeader';
-import EmployeeList from './EmployeeList';
+import CompanyHeader from './src/components/CompanyHeader';
+import EmployeeList from './src/components/EmployeeList';
 
 export default function App() {
   return (
